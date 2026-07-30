@@ -1,0 +1,6 @@
+{
+  "name": "ربات تریدر آلفا | MT5 & Auto-Trader",
+  "description": "ربات هوشمند معاملات خودکار با پشتیبانی از متاتریدر ۴ و ۵، بروکر xChief، حساب‌های پراپ، استراتژی‌های اسکلپ و رشد سود خرد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
